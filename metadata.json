@@ -1,0 +1,6 @@
+{
+  "name": "দোকান হিসাব (Dokan Hisab)",
+  "description": "বাংলাদেশের ছোট ও মাঝারি দোকানদারদের জন্য আধুনিক ডিজিটাল বিক্রি, বাকি, কাস্টমার ও দৈনিক হিসাব ব্যবস্থাপনা অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
